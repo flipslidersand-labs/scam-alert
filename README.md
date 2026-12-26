@@ -8,6 +8,16 @@ Release type: `service`
 
 ---
 
+## Status / 現状
+
+- Updated: 2026-12-26
+- Stage: The first version (Phase 1), which reads text from a screenshot and shows how often it was recorded, landed on 2026-06-27. Only CI and docs have changed since. No deployment is recorded.
+- Next: Finish draft PR #9, which moves CI to Node 22. Phase 2 (LLM-based trend display) has not been started.
+
+- 更新日: 2026-12-26
+- 段階: 画像の文字を読み取り、同じ文言の記録件数を返す最初の版(Phase 1)を 2026-06-27 に入れた。その後は CI と文書の変更だけ。公開した記録は無い。
+- 次にやること: CI の Node を 22 に上げる下書きの PR #9 を仕上げる。Phase 2(LLM での傾向表示)は未着手。
+
 ## English
 
 A web app that lets you upload a screenshot and instantly see how many times the same text pattern has been recorded in the database — powered by OCR, not AI judgment.
