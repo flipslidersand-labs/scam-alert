@@ -8,6 +8,17 @@ Release type: `service`
 
 ---
 
+## Status / 現状
+
+- Updated / 更新日: 2026-12-27
+- Stage / 段階: The Phase 1 code (screenshot OCR and match count) is in place, but there are no tests and the DB schema does not look valid for PostgreSQL (not run). / Phase 1(画像の読み取りと件数表示)のコードはあるが、テストが無く、DB の定義は PostgreSQL の文法に合わないとみられる(未実行)。
+- Next / 次にやること: Fix `db/schema.sql` and the upsert query, and check them in CI. / `db/schema.sql` と更新の SQL を直し、CI で確かめる。
+
+## Analysis / 分析
+
+- [Analysis](docs/analysis.md) (Japanese): guidelines for changes, assessment, and improvements / 改修の指針・観点別の評価・改善点
+- [Metrics](docs/metrics.csv): weekly commits, pull requests, and issues / 週ごとのコミット・PR・Issue など
+
 ## English
 
 A web app that lets you upload a screenshot and instantly see how many times the same text pattern has been recorded in the database — powered by OCR, not AI judgment.
